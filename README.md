@@ -1,1 +1,3 @@
-This project is for linux
+# Desktop Switcher Widget
+
+A virtual desktop switcher for 
